@@ -90,7 +90,7 @@ show_sidetoc: true
 <li><strong>Content</strong>: sixteen recommenders, from chronological, popularity and follower-based feeds to interest-based, collaborative, hybrid ones.</li>
 <li><strong>Follow</strong>: five suggestion strategies optionally biased toward the same political leaning.</li>
 </ul>
-<p><a class="ys-more" href="{{ site.baseurl }}/modeling#recommender-systems">All the recommenders, one by one &rarr;</a> &nbsp; <a class="ys-more" href="https://y-not.social/YMicroblogging">YMicroblogging site &rarr;</a></p>
+<p><a class="ys-more" href="{{ site.baseurl }}/modeling#recommender-systems">All the recommenders, one by one &rarr;</a> &nbsp; <a class="ys-more" href="https://y-not.social/YSimulator">YSimulator site &rarr;</a></p>
 </div>
 </div>
 </div>

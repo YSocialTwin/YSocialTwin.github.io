@@ -36,7 +36,7 @@ header_img: assets/images/og/plugins.png
 <div>
 <span class="ys-pill">Bluesky- and X-like</span>
 <h3>Microblogging</h3>
-<p>Short posts, replies, reactions and follows in a timeline. Pick the runtime that matches the size of your simulation. <a href="https://y-not.social/YMicroblogging">More about the platform</a>.</p>
+<p>Short posts, replies, reactions and follows in a timeline. Pick the runtime that matches the size of your simulation. <a href="https://y-not.social/YSimulator">More about the platform</a>.</p>
 <ul class="ys-variants">
 <li><strong>Standard.</strong> The client that drives the agents and the server that hosts the platform.<span class="ys-chips"><a class="ys-chip" href="https://github.com/YSocialTwin/YClient" target="_blank" rel="noopener">YClient</a><a class="ys-chip" href="https://github.com/YSocialTwin/YServer" target="_blank" rel="noopener">YServer</a></span></li>
 <li><strong>HPC.</strong> A distributed alternative, built on Ray, for large populations on clusters.<span class="ys-chips"><a class="ys-chip" href="https://github.com/YSocialTwin/YSimulator" target="_blank" rel="noopener">YSimulator</a></span></li>
