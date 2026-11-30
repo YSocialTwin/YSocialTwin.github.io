@@ -48,13 +48,48 @@ header_img: assets/images/og/whats_new.png
 </div>
 </div>
 
-<img class="ys-row-img ys-fig" src="{{ site.baseurl }}/assets/images/screen_v4/populations.webp" alt="The populations page of the admin panel" loading="lazy" width="1600" height="994">
+## Installing and running
 
-## Fixes
+<div class="ys-tabs" data-tabs data-label="Installing and running">
 
-- **LLM servers that need a key** (OpenAI, DeepSeek and similar): *Fetch Models* works again, and the key can be stored in the user LLM configuration.
-- **Plugins install** also when the data folder path contains a space.
-- **The Italian interface** recovers 1713 translations that had been lost.
+<div class="ys-tabpanel" id="nw-install" data-title="Install">
+<p>Four ways to install, all described on the <a href="{{ site.baseurl }}/download">install page</a>:</p>
+<dl class="ys-feat one">
+<div><dt>Desktop installer</dt><dd>The easiest route, with a launcher that looks after YSocial.</dd></div>
+<div><dt>pip wheel</dt><dd>The <code>ysocial</code> command, with Python 3.12.</dd></div>
+<div><dt>Docker</dt><dd>An image on the GitHub Container Registry.</dd></div>
+<div><dt>From source</dt><dd>For development and customisation.</dd></div>
+</dl>
+</div>
+
+<div class="ys-tabpanel" id="nw-first" data-title="First run">
+<p>Log in as admin, then follow the welcome wizard: population, experiment, client, run.</p>
+<div class="ys-split-2 ys-top">
+<img class="ys-row-img" src="{{ site.baseurl }}/assets/images/screen_v4/Login.webp" alt="YSocial login screen" loading="lazy">
+<img class="ys-row-img" src="{{ site.baseurl }}/assets/images/screen_v4/home3.webp" alt="Welcome wizard, step 1: create your population" loading="lazy">
+</div>
+</div>
+
+<div class="ys-tabpanel" id="nw-launcher" data-title="Launcher">
+<ul>
+<li><strong>It installs, starts, updates and uninstalls.</strong> Closing the YSocial window stops YSocial and every service it started.</li>
+<li><strong>Browser or window.</strong> You can open YSocial in your browser instead. Jupyter Lab is opt-in.</li>
+<li><strong>Updates keep your work.</strong> The launcher checks the latest release (switchable off) and installs over the current version. Data and experiments are kept, and the database is upgraded on next start.</li>
+<li><strong>One data folder.</strong> Everything lives in <code>YSOCIAL_HOME</code>: a backup or a move is a single copy (see <a href="{{ site.baseurl }}/download#where-your-data-lives">where your data lives</a>).</li>
+</ul>
+</div>
+
+<div class="ys-tabpanel" id="nw-good" data-title="Good to know">
+<ul>
+<li><strong>Toxicity detection is optional.</strong> PyTorch and the model are not in the base install: add them from the launcher, or with the <code>[toxicity]</code> extra.</li>
+<li><strong>Plugins update separately,</strong> from the admin panel, which shows the installed and the latest release of each.</li>
+<li><strong>Verifiable downloads.</strong> Each release ships a <code>SHA256SUMS.txt</code>.</li>
+<li><strong>PyInstaller builds are gone.</strong> The old per-OS bundles are replaced by the new installer.</li>
+<li><strong>Telemetry</strong> is anonymised and can be switched off in the admin panel.</li>
+</ul>
+</div>
+
+</div>
 
 ## Upgrading
 
