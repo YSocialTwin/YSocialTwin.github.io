@@ -2,7 +2,7 @@
 layout: default-full
 title: "Download and install"
 subtitle: "One page, four ways to run YSocial. Pick the one that fits you."
-eyebrow: "Version 4.0.0"
+eyebrow: "Version 4.1.0"
 header_title: "Install YSocial"
 header_type: hero
 show_sidetoc: true

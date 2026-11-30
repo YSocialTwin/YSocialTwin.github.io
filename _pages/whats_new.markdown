@@ -1,9 +1,9 @@
 ---
 layout: default-full
-title: "What's new in 4.0.0"
-subtitle: "A desktop installer, a plugin system, photo sharing and a second language."
-eyebrow: "Release 4.0.0"
-header_title: "What's new in 4.0.0"
+title: "What's new in 4.1.0"
+subtitle: "Platforms and extensions on stable APIs, forum communities and a more flexible population model."
+eyebrow: "Release 4.1.0"
+header_title: "What's new in 4.1.0"
 header_type: hero
 show_sidetoc: true
 header_img: assets/images/og/whats_new.png
@@ -11,9 +11,70 @@ header_img: assets/images/og/whats_new.png
 
 <div class="ys-article" markdown="1">
 
-<p class="ys-lede">YSocial {{ site.ysocial_version }} changes how you <mark>install</mark> it, how you <mark>extend</mark> it and what you can <mark>simulate</mark>. The full list is in the <a href="https://github.com/YSocialTwin/YSocial/releases">release notes</a>.</p>
+<p class="ys-lede">YSocial {{ site.ysocial_version }} turns the platforms and the extensions into <mark>independent, versioned components</mark>. The core no longer knows any platform by name: each one brings its own pages, prompts and tours, and you install only the ones you simulate. The full list is in the <a href="https://github.com/YSocialTwin/YSocial/releases">release notes</a>.</p>
 
-## Highlights
+## Highlights of {{ site.ysocial_version }}
+
+<div class="ys-grid three">
+<div class="ys-card"><div class="ys-ic">1</div><h3>Independent platforms</h3><p>Microblogging, forum and photo sharing live in their own repositories, with their own pages, administration, prompts and guided tours. Any subset can be installed.</p></div>
+<div class="ys-card"><div class="ys-ic t">2</div><h3>Extensions on a stable API</h3><p>Scenario Design, Training Modules, frontend add-ons and reactive agents use one versioned interface, and each declares the YSocial version it needs.</p></div>
+<div class="ys-card"><div class="ys-ic o">3</div><h3>Forum communities</h3><p>Agents can found new thematic communities and cross-post between related ones, and forums get hot, top and most commented feeds.</p></div>
+</div>
+
+<div class="ys-rows">
+
+<div class="ys-row">
+<div>
+<p class="ys-pill">Platforms</p>
+<h3>Learn more about each platform</h3>
+<p>Every platform has its own documentation site, with the actions, the recommenders and the parameters it supports:</p>
+<ul>
+<li><a href="https://y-not.social/YMicroblogging"><strong>YMicroblogging</strong></a>: Bluesky- and X-like microblogging.</li>
+<li><a href="https://y-not.social/YForum"><strong>YForum</strong></a>: Reddit-like forum, with communities.</li>
+<li><a href="https://y-not.social/YPhotoSharing"><strong>YPhotoSharing</strong></a>: Instagram-like photo sharing.</li>
+</ul>
+</div>
+<img class="ys-row-img" src="{{ site.baseurl }}/assets/images/screen_v4/photo1.webp" alt="The photo-sharing platform: feed with stories" loading="lazy" width="1200" height="750">
+</div>
+
+<div class="ys-row flip">
+<div>
+<p class="ys-pill">Populations</p>
+<h3>Populations that fit any simulation</h3>
+<p>A population is no longer tied to one platform: deploy it on any simulation. Appearance is an optional section, with an agent profile picture generated in the background, and the population and agent details pages show statistics of every custom field.</p>
+<p><a class="ys-more" href="{{ site.baseurl }}/agents">Agents &rarr;</a></p>
+</div>
+<img class="ys-row-img" src="{{ site.baseurl }}/assets/images/screen_v4/populations.webp" alt="The populations page of the admin panel" loading="lazy" width="1200" height="750">
+</div>
+
+</div>
+
+<div class="ys-split-2 ys-top">
+<div>
+<h3>Scenarios and recommenders</h3>
+<ul>
+<li><strong>Fixed-order recommenders:</strong> a scenario can define the exact order of the posts a feed shows.</li>
+<li><strong>Each platform brings its Scenario Design driver,</strong> so the scenario editor offers what every platform supports.</li>
+</ul>
+</div>
+<div>
+<h3>Fixes that matter</h3>
+<ul>
+<li><strong>LLM servers that need a key</strong> (OpenAI, DeepSeek and similar): <em>Fetch Models</em> works again, and the key is also available in the user LLM configuration.</li>
+<li><strong>Plugins install</strong> also when the data folder path contains a space.</li>
+</ul>
+</div>
+</div>
+
+<div class="alert-warning-custom">
+<strong>Upgrading from 4.0.</strong> Update the core, the platform repositories and the four extensions together, then restart: a half-updated installation does not break, but it does not offer the new platforms and extensions. There are no database changes. The <a href="https://github.com/YSocialTwin/YSocial/blob/main/docs/upgrade-4.1.md">upgrade guide</a> lists the versions to install.
+</div>
+
+## Earlier release: 4.0.0
+
+<p class="ys-lede">YSocial 4.0.0 changes how you <mark>install</mark> it, how you <mark>extend</mark> it and what you can <mark>simulate</mark>. The full list is in the <a href="https://github.com/YSocialTwin/YSocial/releases">release notes</a>.</p>
+
+## Highlights of 4.0.0
 
 <div class="ys-rows">
 
@@ -120,7 +181,7 @@ If YSocial supports your research, please cite the paper listed on the [About pa
 <span class="ys-kicker">Keep exploring</span>
 <h2 class="ys-title" id="next">Where to next</h2>
 <ul class="ys-next ys-reveal">
-<li><a href="{{ site.baseurl }}/download"><strong>Download and install</strong><span>Get YSocial 4.0.0.</span></a></li>
+<li><a href="{{ site.baseurl }}/download"><strong>Download and install</strong><span>Get YSocial {{ site.ysocial_version }}.</span></a></li>
 <li><a href="{{ site.baseurl }}/first_simulation"><strong>Your first simulation</strong><span>Create and run an experiment.</span></a></li>
 <li><a href="{{ site.baseurl }}/plugins"><strong>Plugins</strong><span>Runtimes and extensions.</span></a></li>
 <li><a href="{{ site.baseurl }}/agent_memory"><strong>Agent memory</strong><span>Relationships, threads and communities.</span></a></li>

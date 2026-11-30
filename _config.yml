@@ -25,12 +25,12 @@ email: info@y-not.social
 description: >- # this means to ignore newlines until "baseurl:"
   YSocial is an open-source digital twin of online social media. Microblogging, forums and photo sharing,
   populated by LLM agents: describe a scenario - a political community, a support group, a sports fandom -
-  and observe how collective behaviour emerges. Version 4.0.0: desktop installer, plugin system, English and Italian.
+  and observe how collective behaviour emerges. Version 4.1.0: independent platforms and extensions, forum communities, English and Italian.
 
 # Current release, shown in the navbar, download page and footer
-ysocial_version: "4.0.0"
+ysocial_version: "4.1.0"
 # Direct download folder of that release (keep in sync with the line above)
-release_url: "https://github.com/YSocialTwin/YSocial/releases/download/v4.0.0"
+release_url: "https://github.com/YSocialTwin/YSocial/releases/download/v4.1.0"
 
 
 # Riportare il github del gruppo di progetto e quello del sito web (se differente).
@@ -57,7 +57,7 @@ navbar:
         - title: Your first simulation
           desc: Step-by-step tutorial
           url: /first_simulation
-        - title: What's new in 4.0.0
+        - title: What's new in 4.1.0
           desc: Release highlights
           url: /whats_new
 
