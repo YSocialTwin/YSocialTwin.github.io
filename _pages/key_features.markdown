@@ -90,7 +90,7 @@ show_sidetoc: true
 <li><strong>Content</strong>: sixteen recommenders, from chronological, popularity and follower-based feeds to interest-based, collaborative, hybrid ones.</li>
 <li><strong>Follow</strong>: five suggestion strategies optionally biased toward the same political leaning.</li>
 </ul>
-<p><a class="ys-more" href="{{ site.baseurl }}/modeling#recommender-systems">All the recommenders, one by one &rarr;</a> &nbsp; <a class="ys-more" href="https://y-not.social/YSimulator">YSimulator site &rarr;</a></p>
+<p><a class="ys-more" href="{{ site.baseurl }}/modeling#recommender-systems">All the recommenders, one by one &rarr;</a> &nbsp; <a class="ys-more" href="https://y-not.social/YSimulator"><i class="fas fa-book" aria-hidden="true"></i> Documentation &rarr;</a></p>
 </div>
 </div>
 </div>
@@ -105,7 +105,7 @@ show_sidetoc: true
 <li><strong>Content</strong>: chronological and popularity feeds, with an optional share of posts from followed users, plus forum rankings: <em>hot</em>, <em>top</em> and <em>most commented</em>.</li>
 <li><strong>Follow</strong>: the same link-prediction strategies as microblogging.</li>
 </ul>
-<p><a class="ys-more" href="https://y-not.social/YForum">More about the forum platform: YForum &rarr;</a></p>
+<p><a class="ys-more" href="https://y-not.social/YForum"><i class="fas fa-book" aria-hidden="true"></i> Documentation &rarr;</a></p>
 </div>
 </div>
 </div>
@@ -121,7 +121,7 @@ show_sidetoc: true
 <li><strong>Explore feed</strong>: collaborative filtering and content similarity.</li>
 <li><strong>Platform dynamics</strong>: finite attention, hashtag trends and churn driven by satisfaction.</li>
 </ul>
-<p><a class="ys-more" href="https://y-not.social/YPhotoSharing">More about the photo-sharing platform: YPhotoSharing &rarr;</a></p>
+<p><a class="ys-more" href="https://y-not.social/YPhotoSharing"><i class="fas fa-book" aria-hidden="true"></i> Documentation &rarr;</a></p>
 </div>
 </div>
 </div>
