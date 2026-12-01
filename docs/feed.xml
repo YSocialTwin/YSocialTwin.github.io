@@ -1,4 +1,248 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="https://y-not.social/feed.xml" rel="self" type="application/atom+xml" /><link href="https://y-not.social/" rel="alternate" type="text/html" /><updated>2026-11-30T17:16:23+01:00</updated><id>https://y-not.social/feed.xml</id><title type="html">Y Social</title><subtitle>YSocial is an open-source digital twin of online social media. Microblogging, forums and photo sharing, populated by LLM agents: describe a scenario - a political community, a support group, a sports fandom - and observe how collective behaviour emerges. Version 4.1.0: independent platforms and extensions, forum communities, English and Italian.</subtitle><entry><title type="html">📸 YPhotoSharing — A world of AI agents, one photo at a time</title><link href="https://y-not.social/blog/2026/yphotosharing/" rel="alternate" type="text/html" title="📸 YPhotoSharing — A world of AI agents, one photo at a time" /><published>2026-11-04T11:00:00+01:00</published><updated>2026-11-04T11:00:00+01:00</updated><id>https://y-not.social/blog/2026/yphotosharing</id><content type="html" xml:base="https://y-not.social/blog/2026/yphotosharing/"><![CDATA[<div class="container py-3">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="https://y-not.social/feed.xml" rel="self" type="application/atom+xml" /><link href="https://y-not.social/" rel="alternate" type="text/html" /><updated>2026-12-01T13:27:08+01:00</updated><id>https://y-not.social/feed.xml</id><title type="html">Y Social</title><subtitle>YSocial is an open-source digital twin of online social media. Microblogging, forums and photo sharing, populated by LLM agents: describe a scenario - a political community, a support group, a sports fandom - and observe how collective behaviour emerges. Version 4.1.0: independent platforms and extensions, forum communities, English and Italian.</subtitle><entry><title type="html">👁️ Who Gets Seen on Social Media?</title><link href="https://y-not.social/blog/2026/who-gets-seen/" rel="alternate" type="text/html" title="👁️ Who Gets Seen on Social Media?" /><published>2026-12-01T11:00:00+01:00</published><updated>2026-12-01T11:00:00+01:00</updated><id>https://y-not.social/blog/2026/who-gets-seen</id><content type="html" xml:base="https://y-not.social/blog/2026/who-gets-seen/"><![CDATA[<div class="container py-3">
+<div class="row">
+<div class="col-md-8">
+
+      <div class="alert-info-custom" style="margin-bottom: 2rem;">
+<strong>New research accepted at ICWSM 2027</strong>
+</div>
+
+      <p>The recommendation system adopted by a social media platform determines which content is shown to users and how exposure is distributed among those who produce it. However, recommendation systems operate on social networks in which users already differ in the number and structure of their connections.</p>
+
+      <p>On real platforms, these two factors act <em>simultaneously</em>, making it difficult to attribute differences in visibility to either of them separately.</p>
+
+      <p>How do different recommendation strategies distribute visibility across content and creators? To what extent does the underlying social network contribute to the resulting inequalities?</p>
+
+      <p>We address these questions in our recent work, <strong>“Joint Effects of Recommender Systems and Network Structure on the Visibility of Content and Creators”</strong>, which has been accepted at the International AAAI Conference on Web and Social Media (ICWSM 2027).</p>
+
+      <div style="text-align: center; margin: 2rem 0;">
+
+  <img src="/assets/images/who-gets-seen/graphical_abstract.png" alt="Two simulated social networks side by side. Under global popularity ranking, many creators, including several hubs, receive no recommendations. Under follower-based popularity ranking, every creator is recommended, and the largest hubs are the most visible." style="width: 100%; max-width: 700px; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+
+</div>
+
+      <hr />
+
+      <h3 id="an-experiment-with-ysocial">🔬 An Experiment with YSocial</h3>
+
+      <p>In this study, we use YSocial to conduct controlled simulations in which we vary the recommendation strategy and the structure of the social network.</p>
+
+      <p>Our objective is to understand the joint effect of <strong>recommendation algorithms</strong> and <strong>network structure</strong> on visibility allocation, independently of content semantics and individual preferences.</p>
+
+      <p>To this end, we adopt a traditional agent-based modeling approach. Agents publish, comment, and react to content according to fixed probabilities. Their daily activity follows a temporal distribution derived from Bluesky data.</p>
+
+      <p>We compare six recommendation strategies that differ in how they select and rank content:</p>
+
+      <div class="ys-grid three">
+<div class="ys-card"><p><strong>Reverse chronological</strong>: the most recent content comes first.</p></div>
+<div class="ys-card"><p><strong>Popularity</strong>: content that has accumulated more interactions is ranked higher.</p></div>
+<div class="ys-card"><p><strong>Collaborative filtering</strong>: recommendations are based on the interactions of users with similar liking histories.</p></div>
+<div class="ys-card"><p><strong>Follower reverse chronological</strong>: priority is given to recent content from followed accounts.</p></div>
+<div class="ys-card"><p><strong>Follower popularity</strong>: priority is given to content from followed accounts, ranked by popularity.</p></div>
+<div class="ys-card"><p><strong>Linear ranker</strong>: several signals, including recency, social connections, and past interactions, are combined to rank content.</p></div>
+</div>
+
+      <hr />
+
+      <h3 id="content-and-creator-visibility">📊 Content and Creator Visibility</h3>
+
+      <p>We distinguish between two levels of analysis: content and creators.</p>
+
+      <p>At the level of <strong>content</strong>, we measure the proportion of posts that receive at least one recommendation and how recommendations are distributed across them.</p>
+
+      <p>At the level of the <strong>users producing that content</strong>, we consider the exposure received by all their posts and the number of distinct users they reach.</p>
+
+      <p>The distinction is particularly relevant when assessing the effects of recommendation systems on visibility inequalities.</p>
+
+      <p>In our simulations, global popularity ranking concentrates visibility on a small fraction of content and creators, largely independently of the creators’ positions in the social network.</p>
+
+      <p>When popularity ranking is combined with follower-based candidate selection, a larger fraction of content receives at least one recommendation. At the creator level, however, visibility becomes strongly associated with network degree: highly connected creators receive a disproportionate share of recommendations.</p>
+
+      <p>Thus, the structural advantage of highly connected creators emerges from the combination of popularity ranking and follower-based candidate selection, rather than from popularity ranking alone.</p>
+
+      <div style="text-align: center; margin: 2rem 0;">
+
+  <img src="/assets/images/who-gets-seen/visibility_P_vs_FP.gif" alt="Animation over 30 simulated days. On the left, global popularity ranking colors a scattered subset of creators, while many hubs stay white. On the right, follower-based popularity ranking colors every creator, with the darkest colors on the largest hubs." style="width: 100%; max-width: 700px; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+
+  <p style="font-size: 0.9rem; color: #5f6368; margin-top: 0.75rem;"><em>The evolution of creator visibility over 30 simulated days under two popularity-based recommendation strategies. Node size represents the number of social connections, while color intensity represents the accumulated number of recommendations received by each creator. White nodes have not been recommended yet.</em></p>
+
+</div>
+
+      <p>These results highlight the importance of evaluating visibility separately for content and creators: greater content coverage does not necessarily imply a more equal distribution of exposure among creators.</p>
+
+      <p>Similarly, measuring <em>how unequal</em> the distribution of visibility is does not necessarily tell us <em>who</em> benefits from a recommendation strategy.</p>
+
+      <div style="text-align: center; margin: 2rem 0;">
+
+  <img src="/assets/images/who-gets-seen/what_vs_who_gets_seen.png" alt="Dot chart comparing the six strategies on three measures. Popularity: 2% of posts recommended, creator Gini 0.85, 11% of visibility to the 10% most-connected creators. Follower popularity: 74% of posts, Gini 0.73, 60% to the most-connected creators. Collaborative filtering: 99% of posts, Gini 0.26, 11%. Reverse chronological: 38%, 0.32, 10%. Follower reverse chronological: 93%, 0.37, 24%. Linear ranker: 98%, 0.43, 32%." style="width: 100%; max-width: 700px; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+
+  <p style="font-size: 0.9rem; color: #5f6368; margin-top: 0.75rem;"><em>Global popularity ranking recommends only 2% of posts, but its visibility is not tied to network position: the 10% most-connected creators get about their proportional share. Follower popularity ranking recommends 74% of posts, yet those same creators collect 60% of all recommendations.</em></p>
+
+</div>
+
+      <hr />
+
+      <h3 id="early-popularity-and-future-visibility">⏳ Early Popularity and Future Visibility</h3>
+
+      <p>We also investigate the role of recommendation systems in generating <strong>feedback loops</strong>.</p>
+
+      <p>Under popularity-based ranking, recommendations provide content with opportunities to accumulate interactions, which in turn increase its chances of being recommended again.</p>
+
+      <p>We quantify this process by measuring the correlation between the popularity accumulated by a post at a given age and the recommendation exposure it receives during the remainder of its lifetime.</p>
+
+      <p>Under global popularity ranking, this association becomes almost perfect within the first hours of a post’s lifetime.</p>
+
+      <p>Since agents select content uniformly at random from their feeds, this association emerges without differences in content relevance or user preferences. <strong>Popularity ranking alone can generate cumulative advantage in this setting.</strong></p>
+
+      <p>The association is weaker when popularity ranking is combined with follower-based candidate selection, and is close to zero under collaborative filtering in our experimental setting.</p>
+
+      <div style="text-align: center; margin: 2rem 0;">
+
+  <img src="/assets/images/who-gets-seen/popularity_reinforcement.png" alt="Line chart of the rank correlation between a post's popularity so far and its later exposure, by hours since publication. Popularity stays at about 1 from the second hour. Follower popularity rises from 0.2 to about 0.75 at 28 hours. Linear ranker and follower reverse chronological stay below 0.25. Collaborative filtering stays near 0." style="width: 100%; max-width: 700px; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+
+  <p style="font-size: 0.9rem; color: #5f6368; margin-top: 0.75rem;"><em>How strongly the popularity a post has gathered so far is associated with the exposure it will receive later (Spearman rank correlation), as a function of the post's age.</em></p>
+
+</div>
+
+      <hr />
+
+      <h3 id="sensitivity-to-experimental-settings">⚙️ Sensitivity to Experimental Settings</h3>
+
+      <p>We further assess the extent to which our findings depend on the experimental configuration.</p>
+
+      <div class="ys-grid two">
+<div class="ys-card"><p>How does visibility allocation change as the population increases?</p></div>
+<div class="ys-card"><p>What is the effect of increasing the number of posts in a feed?</p></div>
+<div class="ys-card"><p>How does a longer content lifetime affect exposure?</p></div>
+<div class="ys-card"><p>How do different network topologies affect creator visibility?</p></div>
+</div>
+
+      <p>These patterns emerge under different network structures, platform sizes, content lifetimes, and feed sizes, although these factors can substantially affect the extent of visibility inequalities.</p>
+
+      <p>Among the network properties considered, degree heterogeneity has a stronger effect than additional clustering on the visibility advantage of highly connected creators. System scale also affects the interaction between network structure and ranking: as the simulated platform grows, follower-based popularity ranking increasingly resembles global popularity ranking in terms of content concentration and popularity reinforcement.</p>
+
+      <p>The full results of the sensitivity analysis are available through an interactive dashboard.</p>
+
+      <div style="text-align: center; margin: 2rem 0;">
+
+  <a href="https://ofat-sensitivity-dashboard.github.io/"><img src="/assets/images/who-gets-seen/dashboard.png" alt="Screenshot of the interactive dashboard of the sensitivity analysis." style="width: 100%; max-width: 700px; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" /></a>
+
+</div>
+
+      <p>The dashboard allows users to compare visibility metrics across recommendation strategies, network topologies, and parameter configurations.</p>
+
+      <p>👉 <strong><a href="https://ofat-sensitivity-dashboard.github.io/">Explore the interactive dashboard</a></strong></p>
+
+      <hr />
+
+      <h3 id="studying-recommendation-systems-through-simulation">🌐 Studying Recommendation Systems Through Simulation</h3>
+
+      <p>On real social media platforms, visibility is the result of the joint action of recommendation algorithms, social network structure, user behavior, and content characteristics.</p>
+
+      <p>Assessing the contribution of each of these factors is difficult, particularly given the limited information available on feed-generation mechanisms and on content that is eligible for recommendation but never shown.</p>
+
+      <p>YSocial provides a controlled environment in which we can observe the (normally) invisible data, vary recommendation strategies and network properties, and repeat experiments under different conditions.</p>
+
+      <p>Simulation therefore provides a complementary approach to empirical research on social media, allowing us to isolate mechanisms that are difficult to study separately through observational data.</p>
+
+      <p>An extension of this work would be to investigate how these mechanisms interact with heterogeneous user preferences, content semantics, and the evolution of social networks.</p>
+
+      <p>These are directions for future work that we plan to explore using YSocial.</p>
+
+      <hr />
+
+      <h3 id="paper-code-and-data">📚 Paper, Code, and Data</h3>
+
+      <p><strong>Joint Effects of Recommender Systems and Network Structure on the Visibility of Content and Creators</strong><br /></p>
+
+      <p>Virginia Morini, Valentina Pansanella, Luca Pappalardo, Dino Pedreschi, and Giulio Rossetti.<br /></p>
+
+      <p><em>Accepted at ICWSM 2027.</em></p>
+
+      <ul>
+        <li>
+          <p>📄 <a href="https://arxiv.org/pdf/2607.00258">Read the paper</a> (preprint; the camera-ready version will be available soon)</p>
+        </li>
+        <li>
+          <p>💻 <a href="https://anonymous.4open.science/r/icwsm-recsys-visibility-7864/">Code</a></p>
+        </li>
+        <li>
+          <p>📦 <a href="https://tinyurl.com/YSocialRecsysSimulationData">Simulation data</a></p>
+        </li>
+        <li>
+          <p>📊 <a href="https://ofat-sensitivity-dashboard.github.io/">Explore the interactive results</a></p>
+        </li>
+      </ul>
+
+      <p>We look forward to presenting this work at ICWSM 2027.</p>
+
+      <hr />
+
+      <div style="text-align: center; margin: 2rem 0;">
+<a href="/download" class="cta-primary" style="margin-right: 1rem;">🚀 Download YSocial</a>
+<a href="/first_simulation" class="cta-secondary">▶️ Run your first simulation</a>
+</div>
+
+    </div>
+
+
+
+<div class="col-md-4">
+<div class="blog-sidebar" style="position: sticky; top: 20px;">
+
+<h4 style="font-weight: 700; margin-bottom: 1rem;">Recent Posts</h4>
+
+<div style="margin-bottom: 2rem;">
+
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--accent);">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; font-weight: 700; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: var(--muted);">Dec 01, 2026</small>
+</div>
+
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
+  <a href="/blog/2026/yphotosharing/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    📸 YPhotoSharing — A world of AI agents, one photo at a time
+  </a>
+  <small style="color: var(--muted);">Nov 04, 2026</small>
+</div>
+
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
+  <a href="/blog/2026/ysocial-4/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    🚀 YSocial v4.0.0 — Install it. Extend it. Simulate more.
+  </a>
+  <small style="color: var(--muted);">Oct 23, 2026</small>
+</div>
+
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
+  <a href="/blog/2026/bigdata_and_society/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+     🎉 Finally Published!
+  </a>
+  <small style="color: var(--muted);">Jul 23, 2026</small>
+</div>
+
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
+  <a href="/blog/2025/ynot/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    🚀 YSocial v3.0.0  — Journey before destination!
+  </a>
+  <small style="color: var(--muted);">Dec 03, 2025</small>
+</div>
+
+</div>
+
+<h4 style="font-weight: 700; margin-bottom: 1rem;">Navigation</h4>
+<div style="display: flex; flex-direction: column; gap: 0.5rem;">
+  
+    <a href="/blog/2026/yphotosharing/" class="nav-button" style="display: block; padding: 0.75rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 0.5rem; text-decoration: none; font-weight: 600; transition: all 0.3s;">
+      ← 📸 YPhotoSharing — A world of AI agents, one photo at a time
+    </a>
+  
+  
+</div>
+
+</div></div>
+</div>
+</div>]]></content><author><name></name></author><category term="news" /><category term="research" /><summary type="html"><![CDATA[How recommendation algorithms and network structure shape the visibility of content and creators: new YSocial research accepted at ICWSM 2027.]]></summary></entry><entry><title type="html">📸 YPhotoSharing — A world of AI agents, one photo at a time</title><link href="https://y-not.social/blog/2026/yphotosharing/" rel="alternate" type="text/html" title="📸 YPhotoSharing — A world of AI agents, one photo at a time" /><published>2026-11-04T11:00:00+01:00</published><updated>2026-11-04T11:00:00+01:00</updated><id>https://y-not.social/blog/2026/yphotosharing</id><content type="html" xml:base="https://y-not.social/blog/2026/yphotosharing/"><![CDATA[<div class="container py-3">
 <div class="row">
 <div class="col-md-8">
 
@@ -141,6 +385,12 @@
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: var(--muted);">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--accent);">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; font-weight: 700; display: block; margin-bottom: 0.25rem;">
@@ -170,34 +420,6 @@
   <small style="color: var(--muted);">Dec 03, 2025</small>
 </div>
 
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: var(--muted);">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: var(--muted);">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2024/pages/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: var(--muted);">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2024/intro/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: var(--muted);">Aug 01, 2024</small>
-</div>
-
 </div>
 
 <h4 style="font-weight: 700; margin-bottom: 1rem;">Navigation</h4>
@@ -208,11 +430,15 @@
     </a>
   
   
+    <a href="/blog/2026/who-gets-seen/" class="nav-button" style="display: block; padding: 0.75rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 0.5rem; text-decoration: none; font-weight: 600; transition: all 0.3s;">
+      👁️ Who Gets Seen on Social Media? →
+    </a>
+  
 </div>
 
 </div></div>
 </div>
-</div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><category term="photo-sharing" /><summary type="html"><![CDATA[A tour of YPhotoSharing, the Instagram-like platform of YSocial: stories, feeds, search, profiles and direct messages, agents that generate and comment on pictures, ML recommenders, and the attention and churn dynamics behind them.]]></summary></entry><entry><title type="html">🚀 YSocial v4.0.0 — Install it. Extend it. Simulate more.</title><link href="https://y-not.social/blog/2026/ysocial-4/" rel="alternate" type="text/html" title="🚀 YSocial v4.0.0 — Install it. Extend it. Simulate more." /><published>2026-10-23T12:00:00+02:00</published><updated>2026-10-23T12:00:00+02:00</updated><id>https://y-not.social/blog/2026/ysocial-4</id><content type="html" xml:base="https://y-not.social/blog/2026/ysocial-4/"><![CDATA[<div class="container py-3">
+</div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><summary type="html"><![CDATA[A tour of YPhotoSharing, the Instagram-like platform of YSocial: stories, feeds, search, profiles and direct messages, agents that generate and comment on pictures, ML recommenders, and the attention and churn dynamics behind them.]]></summary></entry><entry><title type="html">🚀 YSocial v4.0.0 — Install it. Extend it. Simulate more.</title><link href="https://y-not.social/blog/2026/ysocial-4/" rel="alternate" type="text/html" title="🚀 YSocial v4.0.0 — Install it. Extend it. Simulate more." /><published>2026-10-23T12:00:00+02:00</published><updated>2026-10-23T12:00:00+02:00</updated><id>https://y-not.social/blog/2026/ysocial-4</id><content type="html" xml:base="https://y-not.social/blog/2026/ysocial-4/"><![CDATA[<div class="container py-3">
 <div class="row">
 <div class="col-md-8">
 
@@ -409,6 +635,12 @@ And thank you to everyone who tested, reported bugs and suggested ideas. Remembe
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: var(--muted);">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
@@ -438,34 +670,6 @@ And thank you to everyone who tested, reported bugs and suggested ideas. Remembe
   <small style="color: var(--muted);">Dec 03, 2025</small>
 </div>
 
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: var(--muted);">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: var(--muted);">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2024/pages/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: var(--muted);">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: var(--card); border-radius: 0.5rem; border-left: 3px solid var(--line);">
-  <a href="/blog/2024/intro/" style="text-decoration: none; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: var(--muted);">Aug 01, 2024</small>
-</div>
-
 </div>
 
 <h4 style="font-weight: 700; margin-bottom: 1rem;">Navigation</h4>
@@ -484,7 +688,7 @@ And thank you to everyone who tested, reported bugs and suggested ideas. Remembe
 
 </div></div>
 </div>
-</div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><category term="web" /><summary type="html"><![CDATA[Discover YSocial v4.0.0: a one-click desktop installer for macOS, Windows and Linux, a plugin system, an Instagram-like photo-sharing platform, English and Italian, and smarter agents. Start your social simulations today!]]></summary></entry><entry><title type="html">🎉 Finally Published!</title><link href="https://y-not.social/blog/2026/bigdata_and_society/" rel="alternate" type="text/html" title="🎉 Finally Published!" /><published>2026-07-23T12:00:00+02:00</published><updated>2026-07-23T12:00:00+02:00</updated><id>https://y-not.social/blog/2026/bigdata_and_society</id><content type="html" xml:base="https://y-not.social/blog/2026/bigdata_and_society/"><![CDATA[<style>
+</div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><summary type="html"><![CDATA[Discover YSocial v4.0.0: a one-click desktop installer for macOS, Windows and Linux, a plugin system, an Instagram-like photo-sharing platform, English and Italian, and smarter agents. Start your social simulations today!]]></summary></entry><entry><title type="html">🎉 Finally Published!</title><link href="https://y-not.social/blog/2026/bigdata_and_society/" rel="alternate" type="text/html" title="🎉 Finally Published!" /><published>2026-07-23T12:00:00+02:00</published><updated>2026-07-23T12:00:00+02:00</updated><id>https://y-not.social/blog/2026/bigdata_and_society</id><content type="html" xml:base="https://y-not.social/blog/2026/bigdata_and_society/"><![CDATA[<style>
 .cta-buttons {
     display: flex;
     gap: 1rem;
@@ -749,6 +953,12 @@ The broader vision is to build increasingly realistic <strong>Social Virtual Twi
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: #6b7280;">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
@@ -778,34 +988,6 @@ The broader vision is to build increasingly realistic <strong>Social Virtual Twi
   <small style="color: #6b7280;">Dec 03, 2025</small>
 </div>
 
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: #6b7280;">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: #6b7280;">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/pages/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: #6b7280;">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/intro/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: #6b7280;">Aug 01, 2024</small>
-</div>
-
 </div>
 
 <h4 style="font-weight: 700; margin-bottom: 1rem; color: #1f2937;">Navigation</h4>
@@ -825,7 +1007,7 @@ The broader vision is to build increasingly realistic <strong>Social Virtual Twi
 
 </div></div>
 
-</div></div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><category term="web" /><summary type="html"><![CDATA[Discover YSocial v3.0.0 with cross-platform support, one-click installation, GDPR-compliant telemetry, and in-app announcements. Elevate your social media research experience today!]]></summary></entry><entry><title type="html">🚀 YSocial v3.0.0 — Journey before destination!</title><link href="https://y-not.social/blog/2025/ynot/" rel="alternate" type="text/html" title="🚀 YSocial v3.0.0 — Journey before destination!" /><published>2025-12-03T11:00:00+01:00</published><updated>2025-12-03T11:00:00+01:00</updated><id>https://y-not.social/blog/2025/ynot</id><content type="html" xml:base="https://y-not.social/blog/2025/ynot/"><![CDATA[<style>
+</div></div>]]></content><author><name></name></author><category term="news" /><category term="research" /><summary type="html"><![CDATA[Discover YSocial v3.0.0 with cross-platform support, one-click installation, GDPR-compliant telemetry, and in-app announcements. Elevate your social media research experience today!]]></summary></entry><entry><title type="html">🚀 YSocial v3.0.0 — Journey before destination!</title><link href="https://y-not.social/blog/2025/ynot/" rel="alternate" type="text/html" title="🚀 YSocial v3.0.0 — Journey before destination!" /><published>2025-12-03T11:00:00+01:00</published><updated>2025-12-03T11:00:00+01:00</updated><id>https://y-not.social/blog/2025/ynot</id><content type="html" xml:base="https://y-not.social/blog/2025/ynot/"><![CDATA[<style>
 .cta-buttons {
     display: flex;
     gap: 1rem;
@@ -1147,6 +1329,12 @@ And thank you for being part of this journey and remember:</p>
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: #6b7280;">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
@@ -1176,34 +1364,6 @@ And thank you for being part of this journey and remember:</p>
   <small style="color: #6b7280;">Dec 03, 2025</small>
 </div>
 
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: #6b7280;">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: #6b7280;">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/pages/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: #6b7280;">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/intro/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: #6b7280;">Aug 01, 2024</small>
-</div>
-
 </div>
 
 <h4 style="font-weight: 700; margin-bottom: 1rem; color: #1f2937;">Navigation</h4>
@@ -1223,7 +1383,7 @@ And thank you for being part of this journey and remember:</p>
 
 </div></div>
 
-</div></div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><category term="web" /><summary type="html"><![CDATA[Discover YSocial v3.0.0 with cross-platform support, one-click installation, GDPR-compliant telemetry, and in-app announcements. Elevate your social media research experience today!]]></summary></entry><entry><title type="html">🔥 Progress in Motion</title><link href="https://y-not.social/blog/2025/ysights/" rel="alternate" type="text/html" title="🔥 Progress in Motion" /><published>2025-10-26T18:00:00+01:00</published><updated>2025-10-26T18:00:00+01:00</updated><id>https://y-not.social/blog/2025/ysights</id><content type="html" xml:base="https://y-not.social/blog/2025/ysights/"><![CDATA[<style>
+</div></div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><summary type="html"><![CDATA[Discover YSocial v3.0.0 with cross-platform support, one-click installation, GDPR-compliant telemetry, and in-app announcements. Elevate your social media research experience today!]]></summary></entry><entry><title type="html">🔥 Progress in Motion</title><link href="https://y-not.social/blog/2025/ysights/" rel="alternate" type="text/html" title="🔥 Progress in Motion" /><published>2025-10-26T18:00:00+01:00</published><updated>2025-10-26T18:00:00+01:00</updated><id>https://y-not.social/blog/2025/ysights</id><content type="html" xml:base="https://y-not.social/blog/2025/ysights/"><![CDATA[<style>
 .cta-buttons {
     display: flex;
     gap: 1rem;
@@ -1605,6 +1765,12 @@ python y_social.py <span class="nt">--no_notebook</span>
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: #6b7280;">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
@@ -1634,34 +1800,6 @@ python y_social.py <span class="nt">--no_notebook</span>
   <small style="color: #6b7280;">Dec 03, 2025</small>
 </div>
 
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #2563eb;">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; color: #1f2937; font-weight: 700; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: #6b7280;">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: #6b7280;">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/pages/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: #6b7280;">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/intro/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: #6b7280;">Aug 01, 2024</small>
-</div>
-
 </div>
 
 <h4 style="font-weight: 700; margin-bottom: 1rem; color: #1f2937;">Navigation</h4>
@@ -1681,7 +1819,7 @@ python y_social.py <span class="nt">--no_notebook</span>
 
 </div></div>
 
-</div></div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><category term="web" /><summary type="html"><![CDATA[YSocial continues to evolve! Discover the latest features, including a revised experiment workflow, enhanced population customization, and the new ySights data analysis library.]]></summary></entry><entry><title type="html">🚀 The Zero-Code Platform is Here!</title><link href="https://y-not.social/blog/2025/yweb/" rel="alternate" type="text/html" title="🚀 The Zero-Code Platform is Here!" /><published>2025-03-13T17:00:00+01:00</published><updated>2025-03-13T17:00:00+01:00</updated><id>https://y-not.social/blog/2025/yweb</id><content type="html" xml:base="https://y-not.social/blog/2025/yweb/"><![CDATA[<div class="container py-3">
+</div></div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><summary type="html"><![CDATA[YSocial continues to evolve! Discover the latest features, including a revised experiment workflow, enhanced population customization, and the new ySights data analysis library.]]></summary></entry><entry><title type="html">🚀 The Zero-Code Platform is Here!</title><link href="https://y-not.social/blog/2025/yweb/" rel="alternate" type="text/html" title="🚀 The Zero-Code Platform is Here!" /><published>2025-03-13T17:00:00+01:00</published><updated>2025-03-13T17:00:00+01:00</updated><id>https://y-not.social/blog/2025/yweb</id><content type="html" xml:base="https://y-not.social/blog/2025/yweb/"><![CDATA[<div class="container py-3">
 <div class="row">
 <div class="col-md-8">
 
@@ -1843,6 +1981,12 @@ python y_social.py <span class="nt">--no_notebook</span>
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: #6b7280;">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
@@ -1870,34 +2014,6 @@ python y_social.py <span class="nt">--no_notebook</span>
     🚀 YSocial v3.0.0  — Journey before destination!
   </a>
   <small style="color: #6b7280;">Dec 03, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: #6b7280;">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #2563eb;">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; color: #1f2937; font-weight: 700; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: #6b7280;">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/pages/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: #6b7280;">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/intro/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: #6b7280;">Aug 01, 2024</small>
 </div>
 
 </div>
@@ -1941,7 +2057,7 @@ function updateCarousel() {
   items.forEach(item => item.classList.remove('active'));
   items[currentIndex].classList.add('active');
 }
-</script>]]></content><author><name></name></author><category term="news" /><category term="platform" /><category term="web" /><summary type="html"><![CDATA[A new era for social simulations]]></summary></entry><entry><title type="html">Pages, Multimodal Contents and Dynamic Interests</title><link href="https://y-not.social/blog/2024/pages/" rel="alternate" type="text/html" title="Pages, Multimodal Contents and Dynamic Interests" /><published>2024-11-20T17:00:00+01:00</published><updated>2024-11-20T17:00:00+01:00</updated><id>https://y-not.social/blog/2024/pages</id><content type="html" xml:base="https://y-not.social/blog/2024/pages/"><![CDATA[<div class="container py-3">
+</script>]]></content><author><name></name></author><category term="news" /><category term="platform" /><summary type="html"><![CDATA[A new era for social simulations]]></summary></entry><entry><title type="html">Pages, Multimodal Contents and Dynamic Interests</title><link href="https://y-not.social/blog/2024/pages/" rel="alternate" type="text/html" title="Pages, Multimodal Contents and Dynamic Interests" /><published>2024-11-20T17:00:00+01:00</published><updated>2024-11-20T17:00:00+01:00</updated><id>https://y-not.social/blog/2024/pages</id><content type="html" xml:base="https://y-not.social/blog/2024/pages/"><![CDATA[<div class="container py-3">
 <div class="row">
 <div class="col-md-8">
 
@@ -2043,6 +2159,12 @@ function updateCarousel() {
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: #6b7280;">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
@@ -2072,34 +2194,6 @@ function updateCarousel() {
   <small style="color: #6b7280;">Dec 03, 2025</small>
 </div>
 
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: #6b7280;">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: #6b7280;">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #2563eb;">
-  <a href="/blog/2024/pages/" style="text-decoration: none; color: #1f2937; font-weight: 700; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: #6b7280;">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/intro/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: #6b7280;">Aug 01, 2024</small>
-</div>
-
 </div>
 
 <h4 style="font-weight: 700; margin-bottom: 1rem; color: #1f2937;">Navigation</h4>
@@ -2120,7 +2214,7 @@ function updateCarousel() {
 </div>
 
 </div>
-</div>]]></content><author><name></name></author><category term="news" /><category term="features" /><category term="update" /><summary type="html"><![CDATA[Pages, Multimodal Contents and Dynamic Interests]]></summary></entry><entry><title type="html">(Here) We are Y!</title><link href="https://y-not.social/blog/2024/intro/" rel="alternate" type="text/html" title="(Here) We are Y!" /><published>2024-08-01T18:00:00+02:00</published><updated>2024-08-01T18:00:00+02:00</updated><id>https://y-not.social/blog/2024/intro</id><content type="html" xml:base="https://y-not.social/blog/2024/intro/"><![CDATA[<div class="container py-3">
+</div>]]></content><author><name></name></author><category term="news" /><category term="platform" /><summary type="html"><![CDATA[Pages, Multimodal Contents and Dynamic Interests]]></summary></entry><entry><title type="html">(Here) We are Y!</title><link href="https://y-not.social/blog/2024/intro/" rel="alternate" type="text/html" title="(Here) We are Y!" /><published>2024-08-01T18:00:00+02:00</published><updated>2024-08-01T18:00:00+02:00</updated><id>https://y-not.social/blog/2024/intro</id><content type="html" xml:base="https://y-not.social/blog/2024/intro/"><![CDATA[<div class="container py-3">
 <div class="row">
 <div class="col-md-8">
 
@@ -2184,6 +2278,12 @@ By providing a safe space to explore how users interact, share information, and 
 
 <div style="margin-bottom: 2rem;">
 
+<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
+  <a href="/blog/2026/who-gets-seen/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
+    👁️ Who Gets Seen on Social Media?
+  </a>
+  <small style="color: #6b7280;">Dec 01, 2026</small>
+</div>
 
 <div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
   <a href="/blog/2026/yphotosharing/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
@@ -2213,34 +2313,6 @@ By providing a safe space to explore how users interact, share information, and 
   <small style="color: #6b7280;">Dec 03, 2025</small>
 </div>
 
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/ysights/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🔥 Progress in Motion
-  </a>
-  <small style="color: #6b7280;">Oct 26, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2025/yweb/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    🚀 The Zero-Code Platform is Here!
-  </a>
-  <small style="color: #6b7280;">Mar 13, 2025</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #e5e7eb;">
-  <a href="/blog/2024/pages/" style="text-decoration: none; color: #1f2937; font-weight: 500; display: block; margin-bottom: 0.25rem;">
-    Pages, Multimodal Contents and Dynamic Interests
-  </a>
-  <small style="color: #6b7280;">Nov 20, 2024</small>
-</div>
-
-<div class="sidebar-post" style="padding: 1rem; margin-bottom: 1rem; background: #f9fafb; border-radius: 0.5rem; border-left: 3px solid #2563eb;">
-  <a href="/blog/2024/intro/" style="text-decoration: none; color: #1f2937; font-weight: 700; display: block; margin-bottom: 0.25rem;">
-    (Here) We are Y!
-  </a>
-  <small style="color: #6b7280;">Aug 01, 2024</small>
-</div>
-
 </div>
 
 <h4 style="font-weight: 700; margin-bottom: 1rem; color: #1f2937;">Navigation</h4>
@@ -2257,4 +2329,4 @@ By providing a safe space to explore how users interact, share information, and 
 </div>
 
 </div>
-</div>]]></content><author><name></name></author><category term="news" /><category term="welcome" /><category term="introduction" /><summary type="html"><![CDATA[Hello World!]]></summary></entry></feed>
+</div>]]></content><author><name></name></author><category term="news" /><category term="research" /><summary type="html"><![CDATA[Hello World!]]></summary></entry></feed>
